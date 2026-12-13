@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-11-21 05:27 UTC",
+  "generatedAt": "2026-12-13 07:53 UTC",
   "entries": [
+    {
+      "commit": "a831d31",
+      "date": "2026-12-13 07:53 UTC",
+      "author": "xllstudio",
+      "message": "Create nextjs.yml",
+      "url": "https://github.com/xllgreen/xllgreen.github.io/commit/a831d31ce732e91ad59b371448f86f7821c98e86"
+    },
     {
       "commit": "c166397",
       "date": "2026-11-21 05:27 UTC",
@@ -553,13 +560,6 @@
       "author": "github-actions[bot]",
       "message": "chore: auto-update AI PriceHub data [skip ci]",
       "url": "https://github.com/xllgreen/xllgreen.github.io/commit/2b8d36369e0ef8ce83546c87574aa6ef11569d3b"
-    },
-    {
-      "commit": "df9ec68",
-      "date": "2026-09-03 19:02 UTC",
-      "author": "github-actions[bot]",
-      "message": "chore: auto-update AI PriceHub data [skip ci]",
-      "url": "https://github.com/xllgreen/xllgreen.github.io/commit/df9ec687cf71129d1ae256bab556161ef94b746a"
     }
   ]
 }
