@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-13 07:53 UTC",
+  "generatedAt": "2026-12-13 08:09 UTC",
   "entries": [
+    {
+      "commit": "c29f951",
+      "date": "2026-12-13 08:09 UTC",
+      "author": "xllstudio",
+      "message": "Delete .github/workflows/nextjs.yml",
+      "url": "https://github.com/xllgreen/xllgreen.github.io/commit/c29f9511207abc0c4c90c4da0aa13bd1ed82de27"
+    },
     {
       "commit": "a831d31",
       "date": "2026-12-13 07:53 UTC",
@@ -553,13 +560,6 @@
       "author": "github-actions[bot]",
       "message": "chore: auto-update AI PriceHub data [skip ci]",
       "url": "https://github.com/xllgreen/xllgreen.github.io/commit/ad75f1f91d2b0c43e9a89b750e004bd7bc8e0899"
-    },
-    {
-      "commit": "2b8d363",
-      "date": "2026-09-04 18:45 UTC",
-      "author": "github-actions[bot]",
-      "message": "chore: auto-update AI PriceHub data [skip ci]",
-      "url": "https://github.com/xllgreen/xllgreen.github.io/commit/2b8d36369e0ef8ce83546c87574aa6ef11569d3b"
     }
   ]
 }
